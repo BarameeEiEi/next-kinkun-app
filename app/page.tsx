@@ -36,7 +36,7 @@ export default function Page() {
         {/* แสดงรูปจาก Internet */}
         <Image
           className="mt-5"
-          src="https://cdn-icons-png.flaticon.com/128/2805/2805947.png"
+          src="https://cdn-icons-png.flaticon.com/128/561/561611.png"
           alt="Image"
           width={150}
           height={150}
